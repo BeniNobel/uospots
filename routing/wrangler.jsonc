@@ -1,0 +1,13 @@
+{
+  "name": "uospots-routing",
+  "main": "worker.py",
+  "compatibility_date": "2026-11-27",
+  "compatibility_flags": ["python_workers"],
+  "r2_buckets": [
+    {
+      "binding": "WALKING_GRAPH_BUCKET",
+      "bucket_name": "uospots-availability",
+      "remote": true,
+    },
+  ],
+}
