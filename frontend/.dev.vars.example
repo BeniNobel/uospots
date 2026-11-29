@@ -1,0 +1,2 @@
+ROUTING_SERVICE_URL="http://127.0.0.1:8000"
+ROUTING_SERVICE_TOKEN="replace-with-a-local-token"
