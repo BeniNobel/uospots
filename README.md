@@ -2,6 +2,8 @@
 
 **uOSpots** is a web application that helps University of Ottawa students find open classrooms for studying. When libraries and other common study spaces are full, students can use uOSpots to find more places to study on campus.
 
+![uOSpots desktop and mobile views](uospots-demo.png)
+
 ## Features
 
 - Displays classrooms with available study time across the University of Ottawa campus.
